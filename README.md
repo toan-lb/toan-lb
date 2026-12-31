@@ -53,16 +53,6 @@ When I have free time at night, I write dev notes at **[toanlb.dev](https://toan
 
 <br/>
 
-<div align="center">
-  <img src="./assets/craft-pipeline-v2.svg" alt="Symphony of a Builder - Games, Automotive HMI, and ToanLB Craft Pipeline" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/workbench-ide-v4.svg" alt="Daily Engineering Workbench - Unity, Automotive HMI, and Verified Blog Lab" width="100%" />
-</div>
-
 ---
 
 ### Book: [Unity Production Engineering — Volume I (Unity 6 & C#)](https://toanlb.dev/en/book/?utm_source=github&utm_medium=profile_readme&utm_campaign=ebook_vol1_part1)
@@ -80,6 +70,18 @@ A technical monograph covering Unity 6 internals, dependency control, Scriptable
     <img src="https://img.shields.io/badge/Early%20Access-189%20Pages%20%7C%20116%20NUnit%20Tests-EAB848?style=flat-square&logoColor=080E1A" alt="Early Access" />
   </a>
 </p>
+
+---
+
+<div align="center">
+  <img src="./assets/craft-pipeline-v2.svg" alt="Symphony of a Builder - Games, Automotive HMI, and ToanLB Craft Pipeline" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/workbench-ide-v4.svg" alt="Daily Engineering Workbench - Unity, Automotive HMI, and Verified Blog Lab" width="100%" />
+</div>
 
 ---
 
